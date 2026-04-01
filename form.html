@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cadastro de Moradores</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        input {
+            width: 100%;
+            padding: 5px;
+            margin: 5px 0;
+        }
+
+        .linha {
+            display: flex;
+            gap: 10px;
+        }
+
+        .linha div {
+            flex: 1;
+        }
+
+        hr {
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Ficha de Cadastro de Moradores</h2>
+
+<form>
+
+    <b>Nome do Condomínio:</b>
+    <input type="text">
+
+    <div class="linha">
+        <div>
+            <b>Apartamento:</b>
+            <input type="text">
+        </div>
+        <div>
+            <input type="radio" name="tipo"> Proprietário
+            <input type="radio" name="tipo"> Locatário
+        </div>
+    </div>
+
+    <b>Nome:</b>
+    <input type="text">
+
+    <div class="linha">
+        <div>
+            <b>RG:</b>
+            <input type="text">
+        </div>
+        <div>
+            <b>CPF:</b>
+            <input type="text">
+        </div>
+        <div>
+            <b>Nascimento:</b>
+            <input type="date">
+        </div>
+    </div>
+
+    <div class="linha">
+        <div>
+            <b>E-mail:</b>
+            <input type="email">
+        </div>
+        <div>
+            <b>Tel. Residencial:</b>
+            <input type="text">
+        </div>
+    </div>
+
+    <b>Tel. Celular:</b>
+    <input type="text">
+
+    <hr>
+
+    <h3>Moradores</h3>
+
+    <div class="linha">
+        <div><input placeholder="Nome"></div>
+        <div><input placeholder="Parentesco"></div>
+        <div><input type="date"></div>
+    </div>
+
+    <div class="linha">
+        <div><input placeholder="Nome"></div>
+        <div><input placeholder="Parentesco"></div>
+        <div><input type="date"></div>
+    </div>
+
+    <div class="linha">
+        <div><input placeholder="Nome"></div>
+        <div><input placeholder="Parentesco"></div>
+        <div><input type="date"></div>
+    </div>
+
+    <hr>
+
+    <h3>Veículos</h3>
+
+    <div class="linha">
+        <div><input placeholder="Marca/Modelo"></div>
+        <div><input placeholder="Cor"></div>
+        <div><input placeholder="Placa"></div>
+    </div>
+
+    <div class="linha">
+        <div><input placeholder="Marca/Modelo"></div>
+        <div><input placeholder="Cor"></div>
+        <div><input placeholder="Placa"></div>
+    </div>
+
+    <hr>
+
+    <h3>Animais</h3>
+
+    <div class="linha">
+        <div><input placeholder="Quantidade"></div>
+        <div><input placeholder="Espécie"></div>
+    </div>
+
+    <div class="linha">
+        <div><input placeholder="Quantidade"></div>
+        <div><input placeholder="Espécie"></div>
+    </div>
+
+    <hr>
+
+    <h3>Emergência</h3>
+
+    <div class="linha">
+        <div><input placeholder="Nome"></div>
+        <div><input placeholder="Parentesco"></div>
+        <div><input placeholder="Contato"></div>
+    </div>
+
+    <div class="linha">
+        <div><input placeholder="Nome"></div>
+        <div><input placeholder="Parentesco"></div>
+        <div><input placeholder="Contato"></div>
+    </div>
+
+    <br>
+
+    <b>Data:</b>
+    <input type="date">
+
+    <b>Assinatura:</b>
+    <input type="text">
+
+    <br><br>
+
+    <input type="submit" value="Enviar"> 
+    
+    <!-- BOTÃO PDF -->
+<button type="button" onclick="gerarpdf()">Salvar em pdf</button>
+
+</form>
+
+</body>
+</html>
